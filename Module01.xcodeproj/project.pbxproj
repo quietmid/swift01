@@ -6,8 +6,15 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		1E2BF1262E4F572B00A54B1A /* ex00ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1E2BF1252E4F572B00A54B1A /* ex00ContentView.swift */; };
+		1E2BF1282E4F573800A54B1A /* ex01ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1E2BF1272E4F573800A54B1A /* ex01ContentView.swift */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		1E2BF1152E4F56EA00A54B1A /* Module01.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Module01.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		1E2BF1252E4F572B00A54B1A /* ex00ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ex00ContentView.swift; sourceTree = "<group>"; };
+		1E2BF1272E4F573800A54B1A /* ex01ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ex01ContentView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -32,6 +39,8 @@
 		1E2BF10C2E4F56EA00A54B1A = {
 			isa = PBXGroup;
 			children = (
+				1E2BF1242E4F56FB00A54B1A /* ex01 */,
+				1E2BF1232E4F56F500A54B1A /* ex00 */,
 				1E2BF1172E4F56EA00A54B1A /* Module01 */,
 				1E2BF1162E4F56EA00A54B1A /* Products */,
 			);
@@ -43,6 +52,22 @@
 				1E2BF1152E4F56EA00A54B1A /* Module01.app */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		1E2BF1232E4F56F500A54B1A /* ex00 */ = {
+			isa = PBXGroup;
+			children = (
+				1E2BF1252E4F572B00A54B1A /* ex00ContentView.swift */,
+			);
+			path = ex00;
+			sourceTree = "<group>";
+		};
+		1E2BF1242E4F56FB00A54B1A /* ex01 */ = {
+			isa = PBXGroup;
+			children = (
+				1E2BF1272E4F573800A54B1A /* ex01ContentView.swift */,
+			);
+			path = ex01;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -119,6 +144,8 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				1E2BF1282E4F573800A54B1A /* ex01ContentView.swift in Sources */,
+				1E2BF1262E4F572B00A54B1A /* ex00ContentView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
